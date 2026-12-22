@@ -1,0 +1,19 @@
+{
+  "kind": "icons",
+  "generated": "2026-12-21",
+  "count": 2,
+  "entries": [
+    {
+      "slug": "lewdzone",
+      "domains": ["lewdzone.com"],
+      "iconUrl": "https://lewdzone.com/branding/lewdzone/android-chrome-512x512.png",
+      "source": "official site resource (verified 512x512 PNG)"
+    },
+    {
+      "slug": "youtube",
+      "domains": ["youtube.com", "www.youtube.com"],
+      "iconUrl": "https://www.youtube.com/s/desktop/17af9725/img/favicon_144x144.png",
+      "source": "official site resource (largest linked icon, 144x144)"
+    }
+  ]
+}
