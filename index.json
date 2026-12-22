@@ -446,5 +446,55 @@
       "iconUrl": "https://music.youtube.com/img/favicon_144.png",
       "source": "official site resource (verified PNG 144x144)"
     }
+  ],
+  "definitions": [
+    {
+      "slug": "lewdzone",
+      "domains": [
+        "lewdzone.com"
+      ],
+      "paths": [
+        "/branding/lewdzone/android-chrome-512x512.png"
+      ],
+      "note": "Official 512 icon lives under branding/, not in homepage icon links (verified PNG 512x512)."
+    },
+    {
+      "slug": "youtube-music",
+      "domains": [
+        "music.youtube.com"
+      ],
+      "paths": [
+        "/img/favicon_144.png"
+      ],
+      "note": "Official YouTube Music host is music.youtube.com (verified PNG 144x144)."
+    },
+    {
+      "slug": "github",
+      "domains": [
+        "github.com"
+      ],
+      "paths": [
+        "/fluidicon.png"
+      ],
+      "note": "Official 512 PNG (verified)."
+    },
+    {
+      "slug": "nhentai",
+      "domains": [
+        "nhentai.net"
+      ],
+      "paths": [
+        "/favicon.png"
+      ],
+      "note": "Site only ships a 32px favicon; engine rejects <144 and the self-hosted sources/ icon (catalogue entry) applies."
+    },
+    {
+      "slug": "rule34video",
+      "domains": [
+        "rule34video.com"
+      ],
+      "paths": [],
+      "note": "Site down with SSL issues (ERR_CERT_AUTHORITY_INVALID, HSTS) as of 2026-12-22; generic providers only until it returns."
+    }
   ]
 }
