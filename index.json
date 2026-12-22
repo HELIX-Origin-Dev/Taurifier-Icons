@@ -1,19 +1,376 @@
 {
   "kind": "icons",
   "generated": "2026-12-21",
-  "count": 2,
+  "count": 46,
   "entries": [
     {
+      "slug": "aws-cloud9",
+      "domains": [
+        "aws.amazon.com"
+      ],
+      "iconUrl": "https://a0.awsstatic.com/libra-css/images/site/touch-icon-ipad-144-smile.png",
+      "source": "official site resource (verified PNG 144x144)"
+    },
+    {
+      "slug": "basecamp",
+      "domains": [
+        "basecamp.com"
+      ],
+      "iconUrl": "https://basecamp.com/assets/images/general/apple-touch-icon.png",
+      "source": "official site resource (verified PNG 512x512)"
+    },
+    {
+      "slug": "connectwise",
+      "domains": [
+        "www.connectwise.com"
+      ],
+      "iconUrl": "https://www.connectwise.com/globalassets/media/icons/favicons/www/cw-schema-logo.png?ts=1104_041942",
+      "source": "official site resource (verified PNG 1200x630)"
+    },
+    {
+      "slug": "devdocs",
+      "domains": [
+        "devdocs.io"
+      ],
+      "iconUrl": "https://devdocs.io/images/apple-icon-160.png",
+      "source": "official site resource (verified PNG 160x160)"
+    },
+    {
+      "slug": "diaro",
+      "domains": [
+        "diaroapp.com"
+      ],
+      "iconUrl": "https://diaroapp.com/favicons/apple-touch-icon-152x152.png",
+      "source": "official site resource (verified PNG 152x152)"
+    },
+    {
+      "slug": "duckduckgo",
+      "domains": [
+        "duckduckgo.com"
+      ],
+      "iconUrl": "https://duckduckgo.com/static-assets/favicons/DDG-iOS-icon_152x152.png",
+      "source": "official site resource (verified PNG 152x152)"
+    },
+    {
+      "slug": "facebook",
+      "domains": [
+        "facebook.com"
+      ],
+      "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://facebook.com/&size=256",
+      "source": "generic favicon service PNG 144x144 for facebook.com"
+    },
+    {
+      "slug": "fastmail",
+      "domains": [
+        "www.fastmail.com"
+      ],
+      "iconUrl": "https://www.fastmail.com/apple-touch-icon.png?v=961604de",
+      "source": "official site resource (verified PNG 180x180)"
+    },
+    {
+      "slug": "feedly",
+      "domains": [
+        "feedly.com"
+      ],
+      "iconUrl": "https://feedly.com/apple-touch-icon.png",
+      "source": "official site resource (verified PNG 144x144)"
+    },
+    {
+      "slug": "github",
+      "domains": [
+        "github.com"
+      ],
+      "iconUrl": "https://github.com/fluidicon.png",
+      "source": "official site resource (verified PNG 512x512)"
+    },
+    {
+      "slug": "gitlab",
+      "domains": [
+        "about.gitlab.com"
+      ],
+      "iconUrl": "https://about.gitlab.com/images/ico/favicon-192x192.png",
+      "source": "official site resource (verified PNG 192x192)"
+    },
+    {
+      "slug": "gitter",
+      "domains": [
+        "gitter.net"
+      ],
+      "iconUrl": "https://gitter.net/assets/favicon/sale/apple-touch-icon.png",
+      "source": "official site resource (verified PNG 180x180)"
+    },
+    {
+      "slug": "google",
+      "domains": [
+        "io.google"
+      ],
+      "iconUrl": "https://io.google/2026/assets/images/icons/favicon-android-chrome-512x512.png",
+      "source": "official site resource (verified PNG 512x512)"
+    },
+    {
+      "slug": "google-messages",
+      "domains": [
+        "googlemessages.com"
+      ],
+      "iconUrl": "https://forsale.spaceship-cdn.com/static/latest/3.latest/assets/fonts/favicon-512x512.png",
+      "source": "official site resource (verified PNG 512x512)"
+    },
+    {
+      "slug": "hipchat",
+      "domains": [
+        "hipchat.app"
+      ],
+      "iconUrl": "https://hipchat.app/brand/logo.png",
+      "source": "official site resource (verified PNG 256x256)"
+    },
+    {
+      "slug": "ifttt",
+      "domains": [
+        "ifttt.ai"
+      ],
+      "iconUrl": "https://web-assets.ifttt.com/builds/assets/apple-touch-icon-ifttt-ai-180-D1OvLiQk.png",
+      "source": "official site resource (verified PNG 180x180)"
+    },
+    {
+      "slug": "instagram",
+      "domains": [
+        "instagram.com"
+      ],
+      "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://instagram.com/&size=256",
+      "source": "generic favicon service PNG 180x180 for instagram.com"
+    },
+    {
+      "slug": "instapaper",
+      "domains": [
+        "instapaper.com"
+      ],
+      "iconUrl": "https://instapaper.com/static/img/apple-icon-144x144.png",
+      "source": "official site resource (verified PNG 145x145)"
+    },
+    {
+      "slug": "jsfiddle",
+      "domains": [
+        "jsfiddle.io"
+      ],
+      "iconUrl": "https://jsfiddle.io/wp-content/uploads/2025/10/cropped-5f278cfc5e5f020b0f82a478_ball-icon-192x192.png",
+      "source": "official site resource (verified PNG 192x192)"
+    },
+    {
       "slug": "lewdzone",
-      "domains": ["lewdzone.com"],
+      "domains": [
+        "lewdzone.com"
+      ],
       "iconUrl": "https://lewdzone.com/branding/lewdzone/android-chrome-512x512.png",
-      "source": "official site resource (verified 512x512 PNG)"
+      "source": "official site resource (verified PNG 512x512)"
+    },
+    {
+      "slug": "medium",
+      "domains": [
+        "medium.com"
+      ],
+      "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://medium.com/&size=256",
+      "source": "generic favicon service PNG 180x180 for medium.com"
+    },
+    {
+      "slug": "messenger",
+      "domains": [
+        "messenger.com"
+      ],
+      "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://messenger.com/&size=256",
+      "source": "generic favicon service PNG 192x192 for messenger.com"
+    },
+    {
+      "slug": "microsoft-todo",
+      "domains": [
+        "microsofttodo.com"
+      ],
+      "iconUrl": "https://forsale.spaceship-cdn.com/static/latest/3.latest/assets/fonts/favicon-512x512.png",
+      "source": "official site resource (verified PNG 512x512)"
+    },
+    {
+      "slug": "nirvanahq",
+      "domains": [
+        "www.nirvanahq.com"
+      ],
+      "iconUrl": "https://www.nirvanahq.com/apple-touch-icon.png",
+      "source": "official site resource (verified PNG 180x180)"
+    },
+    {
+      "slug": "pandora",
+      "domains": [
+        "www.pandora.com"
+      ],
+      "iconUrl": "https://www.pandora.com/img/pandora_favicon_144.png",
+      "source": "official site resource (verified PNG 144x144)"
+    },
+    {
+      "slug": "pinterest",
+      "domains": [
+        "www.pinterest.com"
+      ],
+      "iconUrl": "https://s.pinimg.com/webapp/logo_transparent_144x144-3da7a67b.png",
+      "source": "official site resource (verified PNG 144x144)"
+    },
+    {
+      "slug": "pocket",
+      "domains": [
+        "pocket.com"
+      ],
+      "iconUrl": "https://pocket.com/apple-icon.png?apple-icon.2g_7p44wffq15.png?dpl=e9ca994e5563",
+      "source": "official site resource (verified PNG 180x180)"
+    },
+    {
+      "slug": "pocketcasts",
+      "domains": [
+        "pocketcasts.com"
+      ],
+      "iconUrl": "https://pocketcasts.com/favicons/favicon-512x512.png",
+      "source": "official site resource (verified PNG 512x512)"
+    },
+    {
+      "slug": "producthunt",
+      "domains": [
+        "producthunt.com"
+      ],
+      "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://producthunt.com/&size=256",
+      "source": "generic favicon service PNG 240x240 for producthunt.com"
+    },
+    {
+      "slug": "quire",
+      "domains": [
+        "quire.io"
+      ],
+      "iconUrl": "https://quire.io/Quire_fluid.png",
+      "source": "official site resource (verified PNG 514x514)"
+    },
+    {
+      "slug": "salesforce",
+      "domains": [
+        "www.salesforce.com"
+      ],
+      "iconUrl": "https://wp.sfdcdigital.com/en-us/wp-content/uploads/sites/4/2024/07/Non-profit-Category.png?w=1024",
+      "source": "official site resource (verified PNG 1024x576)"
+    },
+    {
+      "slug": "slack",
+      "domains": [
+        "slack.dev"
+      ],
+      "iconUrl": "https://d34u8crftukxnk.cloudfront.net/slack.dev/local/cropped-slack-favicon.png?w=192",
+      "source": "official site resource (verified PNG 512x512)"
+    },
+    {
+      "slug": "slides",
+      "domains": [
+        "slides.com"
+      ],
+      "iconUrl": "https://slides.com/apple-touch-icon.png",
+      "source": "official site resource (verified PNG 180x180)"
+    },
+    {
+      "slug": "soundcloud",
+      "domains": [
+        "soundcloud.com"
+      ],
+      "iconUrl": "https://a-v2.sndcdn.com/assets/images/sc-icons/fluid-b4e7a64b8b.png",
+      "source": "official site resource (verified PNG 256x256)"
+    },
+    {
+      "slug": "tallyfy",
+      "domains": [
+        "tallyfy.com"
+      ],
+      "iconUrl": "https://tallyfy.com/brand/v1/tallyfy-touch-180-v1.png",
+      "source": "official site resource (verified PNG 180x180)"
+    },
+    {
+      "slug": "teamgantt",
+      "domains": [
+        "www.teamgantt.com"
+      ],
+      "iconUrl": "https://www.teamgantt.com/apple-touch-icon.png",
+      "source": "official site resource (verified PNG 180x180)"
+    },
+    {
+      "slug": "toggl",
+      "domains": [
+        "toggl.com"
+      ],
+      "iconUrl": "https://cdn.prod.website-files.com/69d5a66e796fcbe57f498e94/69f33041c3cd5f4319432537_webClip.png",
+      "source": "official site resource (verified PNG 256x256)"
+    },
+    {
+      "slug": "trello",
+      "domains": [
+        "trello.com"
+      ],
+      "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://trello.com/&size=256",
+      "source": "generic favicon service PNG 256x256 for trello.com"
+    },
+    {
+      "slug": "tumblr",
+      "domains": [
+        "www.tumblr.com"
+      ],
+      "iconUrl": "https://assets.tumblr.com/pop/manifest/apple-touch-icon-f8ea2554.png",
+      "source": "official site resource (verified PNG 192x192)"
+    },
+    {
+      "slug": "twitter",
+      "domains": [
+        "x.com"
+      ],
+      "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://x.com/&size=256",
+      "source": "generic favicon service PNG 256x256 for x.com"
+    },
+    {
+      "slug": "untappd",
+      "domains": [
+        "untappd.com"
+      ],
+      "iconUrl": "https://untappd.com/assets/apple-touch-icon.png",
+      "source": "official site resource (verified PNG 144x144)"
+    },
+    {
+      "slug": "waffle",
+      "domains": [
+        "waffle.dev"
+      ],
+      "iconUrl": "https://waffle.dev/apple-touch-icon.5835c1c5.png",
+      "source": "official site resource (verified PNG 180x180)"
+    },
+    {
+      "slug": "workflowmax",
+      "domains": [
+        "workflowmax.com"
+      ],
+      "iconUrl": "https://cdn.prod.website-files.com/68e316597782e21e4dae6c33/69d4e36466f463e933b371ba_Logo.png",
+      "source": "official site resource (verified PNG 256x256)"
+    },
+    {
+      "slug": "workflowy",
+      "domains": [
+        "workflowy.com"
+      ],
+      "iconUrl": "https://workflowy.com/apple-touch-icon.png",
+      "source": "official site resource (verified PNG 180x180)"
     },
     {
       "slug": "youtube",
-      "domains": ["youtube.com", "www.youtube.com"],
+      "domains": [
+        "youtube.com",
+        "www.youtube.com"
+      ],
       "iconUrl": "https://www.youtube.com/s/desktop/17af9725/img/favicon_144x144.png",
-      "source": "official site resource (largest linked icon, 144x144)"
+      "source": "official site resource (verified PNG 144x144)"
+    },
+    {
+      "slug": "youtube-music",
+      "domains": [
+        "youtubemusic.io"
+      ],
+      "iconUrl": "https://youtubemusic.io/icons/icon-192x192.png",
+      "source": "official site resource (verified PNG 192x192)"
     }
   ]
 }
