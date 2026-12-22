@@ -1,7 +1,7 @@
 {
   "kind": "icons",
   "generated": "2026-12-22",
-  "count": 47,
+  "count": 58,
   "entries": [
     {
       "slug": "aws-cloud9",
@@ -100,6 +100,14 @@
       "source": "official site resource (verified PNG 180x180)"
     },
     {
+      "slug": "gmail",
+      "domains": [
+        "mail.google.com"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/gmail.png",
+      "source": "self-hosted in sources/ (official favicon artwork 256x256 upscaled to 512; no >=144 official/provider PNG found)"
+    },
+    {
       "slug": "google",
       "domains": [
         "io.google"
@@ -108,12 +116,28 @@
       "source": "official site resource (verified PNG 512x512)"
     },
     {
+      "slug": "google-meet",
+      "domains": [
+        "meet.google.com"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/google-meet.png",
+      "source": "self-hosted in sources/ (official favicon artwork 256x256 upscaled to 512; no >=144 official/provider PNG found)"
+    },
+    {
       "slug": "google-messages",
       "domains": [
         "googlemessages.com"
       ],
       "iconUrl": "https://forsale.spaceship-cdn.com/static/latest/3.latest/assets/fonts/favicon-512x512.png",
       "source": "official site resource (verified PNG 512x512)"
+    },
+    {
+      "slug": "google-photos",
+      "domains": [
+        "photos.google.com"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/google-photos.png",
+      "source": "self-hosted in sources/ (official favicon artwork 256x256 upscaled to 512; no >=144 official/provider PNG found)"
     },
     {
       "slug": "hipchat",
@@ -130,6 +154,14 @@
       ],
       "iconUrl": "https://web-assets.ifttt.com/builds/assets/apple-touch-icon-ifttt-ai-180-D1OvLiQk.png",
       "source": "official site resource (verified PNG 180x180)"
+    },
+    {
+      "slug": "iheartradio",
+      "domains": [
+        "iheart.com"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/iheartradio.png",
+      "source": "self-hosted in sources/ (official favicon artwork 256x256 upscaled to 512; no >=144 official/provider PNG found)"
     },
     {
       "slug": "instagram",
@@ -188,6 +220,14 @@
       "source": "official site resource (verified PNG 512x512)"
     },
     {
+      "slug": "nhentai",
+      "domains": [
+        "nhentai.net"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/nhentai.png",
+      "source": "self-hosted in sources/ (Wikimedia official logo artwork, verified PNG 512x512)"
+    },
+    {
       "slug": "nirvanahq",
       "domains": [
         "www.nirvanahq.com"
@@ -210,6 +250,14 @@
       ],
       "iconUrl": "https://s.pinimg.com/webapp/logo_transparent_144x144-3da7a67b.png",
       "source": "official site resource (verified PNG 144x144)"
+    },
+    {
+      "slug": "pivotaltracker",
+      "domains": [
+        "pivotaltracker.com"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/pivotaltracker.png",
+      "source": "self-hosted in sources/ (Wikimedia official logo artwork, verified PNG 512x512)"
     },
     {
       "slug": "pocket",
@@ -244,6 +292,22 @@
       "source": "official site resource (verified PNG 514x514)"
     },
     {
+      "slug": "reddit",
+      "domains": [
+        "reddit.com"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/reddit.png",
+      "source": "self-hosted in sources/ (official favicon artwork 192x192 upscaled to 512; no >=144 official/provider PNG found)"
+    },
+    {
+      "slug": "regexr",
+      "domains": [
+        "regexr.com"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/regexr.png",
+      "source": "self-hosted in sources/ (official favicon artwork 180x180 upscaled to 512; no >=144 official/provider PNG found)"
+    },
+    {
       "slug": "rule34video",
       "domains": [
         "rule34video.com"
@@ -258,6 +322,14 @@
       ],
       "iconUrl": "https://wp.sfdcdigital.com/en-us/wp-content/uploads/sites/4/2024/07/Non-profit-Category.png?w=1024",
       "source": "official site resource (verified PNG 1024x576)"
+    },
+    {
+      "slug": "schoolloop",
+      "domains": [
+        "schoolloop.com"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/schoolloop.png",
+      "source": "self-hosted in sources/ (official favicon artwork 256x256 upscaled to 512; no >=144 official/provider PNG found)"
     },
     {
       "slug": "slack",
@@ -348,6 +420,14 @@
       "source": "official site resource (verified PNG 180x180)"
     },
     {
+      "slug": "whatsapp",
+      "domains": [
+        "whatsapp.com"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/whatsapp.png",
+      "source": "self-hosted in sources/ (Wikimedia official logo artwork, verified PNG 500x503)"
+    },
+    {
       "slug": "workflowmax",
       "domains": [
         "workflowmax.com"
@@ -362,6 +442,14 @@
       ],
       "iconUrl": "https://workflowy.com/apple-touch-icon.png",
       "source": "official site resource (verified PNG 180x180)"
+    },
+    {
+      "slug": "ycombinator",
+      "domains": [
+        "news.ycombinator.com"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/ycombinator.png",
+      "source": "self-hosted in sources/ (official favicon artwork 256x256 upscaled to 512; no >=144 official/provider PNG found)"
     },
     {
       "slug": "youtube",
