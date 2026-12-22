@@ -128,7 +128,13 @@ function judge(buf, finalUrlStr, declaredDomains, minPx, cdnDomains, via) {
     ...declaredDomains.map(registrableDomain),
     ...cdnDomains.map(registrableDomain),
   ];
-  if (!declaredDomainsReg.includes(finalDomain)) {
+  // Self-hosted definition icons (repo files linked directly, e.g.
+  // composed black-background logos with no online source) are
+  // trusted by construction — they are ours, served from this repo.
+  const isSelfHosted =
+    finalUrl.hostname === 'raw.githubusercontent.com' &&
+    finalUrl.pathname.includes('/HELIX-Origin-Dev/taurifier-icons/');
+  if (!isSelfHosted && !declaredDomainsReg.includes(finalDomain)) {
     return {
       ok: false,
       detail: `off-domain redirect ${finalUrl.hostname} (declared: ${declaredDomains.join(', ')})`,
@@ -184,6 +190,25 @@ async function probe(url, declaredDomains, minPx, cdnDomains = []) {
 
 const data = JSON.parse(fs.readFileSync(INDEX, 'utf8'));
 const minPx = data.engine?.minPx ?? 144;
+
+if (process.argv.includes('--schema-only')) {
+  const errors = [];
+  if (data.version !== 2) errors.push('version must be 2');
+  if (typeof minPx !== 'number' || minPx < 16) errors.push('engine.minPx invalid');
+  if (!Array.isArray(data.definitions)) errors.push('definitions must be an array');
+  for (const def of data.definitions ?? []) {
+    if (!def.slug) errors.push('definition missing slug');
+    if (!Array.isArray(def.domains)) errors.push(`${def.slug}: domains must be an array`);
+    if (!Array.isArray(def.paths)) errors.push(`${def.slug}: paths must be an array`);
+  }
+  if (!Array.isArray(data.entries)) errors.push('entries must be an array');
+  if (errors.length) {
+    console.error(`schema validation failed:\n- ${errors.join('\n- ')}`);
+    process.exit(1);
+  }
+  console.log(`schema OK: ${data.definitions.length} definitions, minPx=${minPx}`);
+  process.exit(0);
+}
 const definitions = data.definitions ?? [];
 const today = new Date().toISOString().slice(0, 10);
 

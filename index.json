@@ -359,11 +359,12 @@
         "nhentai.net"
       ],
       "paths": [
+        "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/nhentai.png",
         "/favicon.png",
         "/favicon.ico",
         "/favicon.svg"
       ],
-      "note": "Site only ships a 32px favicon; engine rejects <144 and the self-hosted sources/ icon (catalogue entry) applies.",
+      "note": "Site only ships a 32px favicon (engine rejects <144), so the first path is our self-hosted composed icon: official NHentai emblem (Wikimedia Commons File:NHentai logo.svg, pink #ed2754 wings, n recolored white) centered on black, 1024x1024 (sources/nhentai.png). Favicon paths remain as fallbacks.",
       "status": {
         "lastVerified": "2026-12-22",
         "ok": false,
@@ -480,10 +481,11 @@
         "rule34video.com"
       ],
       "paths": [
+        "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/rule34video.png",
         "/favicon.ico",
         "/apple-touch-icon.png"
       ],
-      "note": "Site down with SSL issues (ERR_CERT_AUTHORITY_INVALID, HSTS) as of 2026-12-22; generic providers only until it returns.",
+      "note": "Self-hosted composed icon first: transparent provider logo (gstatic 180px) stamped centered on black 1024x1024 (sources/rule34video.png) — site down with SSL issues (ERR_CERT_AUTHORITY_INVALID, HSTS) as of 2026-12-22, so no live official >=144 source exists until it returns; favicon paths remain as fallbacks.",
       "status": {
         "lastVerified": "2026-12-22",
         "ok": false,
