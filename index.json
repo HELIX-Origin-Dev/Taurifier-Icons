@@ -449,6 +449,157 @@
   ],
   "definitions": [
     {
+      "slug": "basecamp",
+      "domains": [
+        "basecamp.com"
+      ],
+      "paths": [
+        "/assets/images/general/apple-touch-icon.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "connectwise",
+      "domains": [
+        "www.connectwise.com"
+      ],
+      "paths": [
+        "/globalassets/media/icons/favicons/www/cw-schema-logo.png?ts=1104_041942"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "devdocs",
+      "domains": [
+        "devdocs.io"
+      ],
+      "paths": [
+        "/images/apple-icon-160.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "diaro",
+      "domains": [
+        "diaroapp.com"
+      ],
+      "paths": [
+        "/favicons/apple-touch-icon-152x152.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "duckduckgo",
+      "domains": [
+        "duckduckgo.com"
+      ],
+      "paths": [
+        "/static-assets/favicons/DDG-iOS-icon_152x152.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "fastmail",
+      "domains": [
+        "www.fastmail.com"
+      ],
+      "paths": [
+        "/apple-touch-icon.png?v=961604de"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "feedly",
+      "domains": [
+        "feedly.com"
+      ],
+      "paths": [
+        "/apple-touch-icon.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "github",
+      "domains": [
+        "github.com"
+      ],
+      "paths": [
+        "/fluidicon.png",
+        "/favicon.ico"
+      ],
+      "note": "Official 512 PNG (verified)."
+    },
+    {
+      "slug": "gitlab",
+      "domains": [
+        "about.gitlab.com"
+      ],
+      "paths": [
+        "/images/ico/favicon-192x192.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "gitter",
+      "domains": [
+        "gitter.net"
+      ],
+      "paths": [
+        "/assets/favicon/sale/apple-touch-icon.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "google",
+      "domains": [
+        "io.google"
+      ],
+      "paths": [
+        "/2026/assets/images/icons/favicon-android-chrome-512x512.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "hipchat",
+      "domains": [
+        "hipchat.app"
+      ],
+      "paths": [
+        "/brand/logo.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "ifttt",
+      "domains": [
+        "ifttt.com"
+      ],
+      "paths": [
+        "/builds/assets/apple-touch-icon-ifttt-ai-180-D1OvLiQk.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "instapaper",
+      "domains": [
+        "instapaper.com"
+      ],
+      "paths": [
+        "/static/img/apple-icon-144x144.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "jsfiddle",
+      "domains": [
+        "jsfiddle.io"
+      ],
+      "paths": [
+        "/wp-content/uploads/2025/10/cropped-5f278cfc5e5f020b0f82a478_ball-icon-192x192.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
       "slug": "lewdzone",
       "domains": [
         "lewdzone.com"
@@ -459,6 +610,150 @@
       "note": "Official 512 icon lives under branding/, not in homepage icon links (verified PNG 512x512)."
     },
     {
+      "slug": "nhentai",
+      "domains": [
+        "nhentai.net"
+      ],
+      "paths": [
+        "/favicon.png",
+        "/favicon.ico",
+        "/favicon.svg"
+      ],
+      "note": "Site only ships a 32px favicon; engine rejects <144 and the self-hosted sources/ icon (catalogue entry) applies."
+    },
+    {
+      "slug": "nirvanahq",
+      "domains": [
+        "www.nirvanahq.com"
+      ],
+      "paths": [
+        "/apple-touch-icon.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "pandora",
+      "domains": [
+        "www.pandora.com"
+      ],
+      "paths": [
+        "/img/pandora_favicon_144.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "pocket",
+      "domains": [
+        "pocket.com"
+      ],
+      "paths": [
+        "/apple-icon.png?apple-icon.2g_7p44wffq15.png?dpl=e9ca994e5563"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "pocketcasts",
+      "domains": [
+        "pocketcasts.com"
+      ],
+      "paths": [
+        "/favicons/favicon-512x512.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "quire",
+      "domains": [
+        "quire.io"
+      ],
+      "paths": [
+        "/Quire_fluid.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "rule34video",
+      "domains": [
+        "rule34video.com"
+      ],
+      "paths": [
+        "/favicon.ico",
+        "/apple-touch-icon.png"
+      ],
+      "note": "Site down with SSL issues (ERR_CERT_AUTHORITY_INVALID, HSTS) as of 2026-12-22; generic providers only until it returns."
+    },
+    {
+      "slug": "slides",
+      "domains": [
+        "slides.com"
+      ],
+      "paths": [
+        "/apple-touch-icon.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "tallyfy",
+      "domains": [
+        "tallyfy.com"
+      ],
+      "paths": [
+        "/brand/v1/tallyfy-touch-180-v1.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "teamgantt",
+      "domains": [
+        "www.teamgantt.com"
+      ],
+      "paths": [
+        "/apple-touch-icon.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "untappd",
+      "domains": [
+        "untappd.com"
+      ],
+      "paths": [
+        "/assets/apple-touch-icon.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "waffle",
+      "domains": [
+        "waffle.dev"
+      ],
+      "paths": [
+        "/apple-touch-icon.5835c1c5.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "workflowy",
+      "domains": [
+        "workflowy.com"
+      ],
+      "paths": [
+        "/apple-touch-icon.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
+      "slug": "youtube",
+      "domains": [
+        "youtube.com",
+        "www.youtube.com"
+      ],
+      "paths": [
+        "/s/desktop/17af9725/img/favicon_144x144.png"
+      ],
+      "note": "Auto-derived from official catalogue entry; engine probes live."
+    },
+    {
       "slug": "youtube-music",
       "domains": [
         "music.youtube.com"
@@ -467,34 +762,19 @@
         "/img/favicon_144.png"
       ],
       "note": "Official YouTube Music host is music.youtube.com (verified PNG 144x144)."
-    },
-    {
-      "slug": "github",
-      "domains": [
-        "github.com"
-      ],
-      "paths": [
-        "/fluidicon.png"
-      ],
-      "note": "Official 512 PNG (verified)."
-    },
-    {
-      "slug": "nhentai",
-      "domains": [
-        "nhentai.net"
-      ],
-      "paths": [
-        "/favicon.png"
-      ],
-      "note": "Site only ships a 32px favicon; engine rejects <144 and the self-hosted sources/ icon (catalogue entry) applies."
-    },
-    {
-      "slug": "rule34video",
-      "domains": [
-        "rule34video.com"
-      ],
-      "paths": [],
-      "note": "Site down with SSL issues (ERR_CERT_AUTHORITY_INVALID, HSTS) as of 2026-12-22; generic providers only until it returns."
     }
-  ]
+  ],
+  "iconEngine": {
+    "minPx": 144,
+    "formats": [
+      "png",
+      "svg",
+      "ico",
+      "webp",
+      "jpeg",
+      "gif",
+      "avif"
+    ],
+    "note": "Engine accepts any of these source formats and converts to a verified PNG >= minPx (SVG rasterized, ICO largest frame extracted incl. BMP frames, WebP/JPEG/GIF/AVIF via sharp)."
+  }
 }
