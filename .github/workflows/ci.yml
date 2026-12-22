@@ -1,0 +1,34 @@
+# CI — thin trigger into the org test gate (helix-test-lab), profile
+# `none` + custom command. Sibling data repos are lab-gated by design
+# (2026-12-22): their validation is schema-only and low-risk, unlike
+# Taurifier itself which gates in-repo. Live definition probing runs
+# weekly via weekly-verify.yml, never as a PR gate.
+name: CI
+run-name: "CI · ${{ github.event_name }} · ${{ github.ref_name }}"
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.json'
+      - 'scripts/**'
+      - '.github/workflows/ci.yml'
+  pull_request:
+    paths:
+      - 'index.json'
+      - 'scripts/**'
+      - '.github/workflows/ci.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    uses: HELIX-Origin-Dev/helix-test-lab/.github/workflows/test-matrix.yml@main
+    with:
+      repository: ${{ github.repository }}
+      ref: ${{ github.sha }}
+      profile: none
+      test_command: 'node scripts/verify-definitions.mjs --schema-only'
+    secrets: inherit
