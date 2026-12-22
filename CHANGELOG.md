@@ -2,6 +2,8 @@
 
 All notable changes to Taurifier Icons are documented here.
 
+## Unreleased
+
 ## 0.1.0 - 2026-12-22
 
 Initial versioned release.
