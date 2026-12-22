@@ -106,7 +106,7 @@
         "mail.google.com"
       ],
       "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/gmail.png",
-      "source": "self-hosted in sources/ (official favicon artwork 256x256 upscaled to 512; no >=144 official/provider PNG found)"
+      "source": "self-hosted in sources/ (official favicon artwork kept at native 256x256, no upscale, no >=144 official/provider PNG URL found)"
     },
     {
       "slug": "google",
@@ -122,7 +122,7 @@
         "meet.google.com"
       ],
       "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/google-meet.png",
-      "source": "self-hosted in sources/ (official favicon artwork 256x256 upscaled to 512; no >=144 official/provider PNG found)"
+      "source": "self-hosted in sources/ (official favicon artwork kept at native 256x256, no upscale, no >=144 official/provider PNG URL found)"
     },
     {
       "slug": "google-photos",
@@ -130,7 +130,7 @@
         "photos.google.com"
       ],
       "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/google-photos.png",
-      "source": "self-hosted in sources/ (official favicon artwork 256x256 upscaled to 512; no >=144 official/provider PNG found)"
+      "source": "self-hosted in sources/ (official favicon artwork kept at native 256x256, no upscale, no >=144 official/provider PNG URL found)"
     },
     {
       "slug": "hipchat",
@@ -154,7 +154,7 @@
         "iheart.com"
       ],
       "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/iheartradio.png",
-      "source": "self-hosted in sources/ (official favicon artwork 256x256 upscaled to 512; no >=144 official/provider PNG found)"
+      "source": "self-hosted in sources/ (official favicon artwork kept at native 256x256, no upscale, no >=144 official/provider PNG URL found)"
     },
     {
       "slug": "instagram",
@@ -274,7 +274,7 @@
         "reddit.com"
       ],
       "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/reddit.png",
-      "source": "self-hosted in sources/ (official favicon artwork 192x192 upscaled to 512; no >=144 official/provider PNG found)"
+      "source": "self-hosted in sources/ (official favicon artwork kept at native 192x192, no upscale, no >=144 official/provider PNG URL found)"
     },
     {
       "slug": "regexr",
@@ -282,7 +282,7 @@
         "regexr.com"
       ],
       "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/regexr.png",
-      "source": "self-hosted in sources/ (official favicon artwork 180x180 upscaled to 512; no >=144 official/provider PNG found)"
+      "source": "self-hosted in sources/ (official favicon artwork kept at native 180x180, no upscale, no >=144 official/provider PNG URL found)"
     },
     {
       "slug": "rule34video",
@@ -306,7 +306,7 @@
         "schoolloop.com"
       ],
       "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/schoolloop.png",
-      "source": "self-hosted in sources/ (official favicon artwork 256x256 upscaled to 512; no >=144 official/provider PNG found)"
+      "source": "self-hosted in sources/ (official favicon artwork kept at native 256x256, no upscale, no >=144 official/provider PNG URL found)"
     },
     {
       "slug": "slack",
@@ -427,7 +427,7 @@
         "news.ycombinator.com"
       ],
       "iconUrl": "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/ycombinator.png",
-      "source": "self-hosted in sources/ (official favicon artwork 256x256 upscaled to 512; no >=144 official/provider PNG found)"
+      "source": "self-hosted in sources/ (official favicon artwork kept at native 256x256, no upscale, no >=144 official/provider PNG URL found)"
     },
     {
       "slug": "youtube",
