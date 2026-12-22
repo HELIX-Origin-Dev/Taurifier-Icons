@@ -1,23 +1,28 @@
 # Taurifier Icons
 
-URL catalogue of site icons for Taurifier-wrapped apps. The builder
-resolves icons in this order: user-provided `--icon` → combined index
-(`taurifier.helix-origin.club/index.json`) → this repo's raw
-`index.json` → icon-provider search (Google favicon services,
-DuckDuckGo, Simple Icons CDN, Wikipedia/Wikimedia Commons; verified
-PNG ≥144px only) → legacy gitcloud store → bundled Taurifier fallback.
+Icon **discovery definitions** for Taurifier-wrapped apps. There are no
+hardcoded icon URLs and no self-hosted icon files in this repo: the
+builder's definitions engine probes each site live (definition paths,
+generic paths, homepage-linked icons), accepts the largest verified
+PNG ≥144px, rasterizes SVG, extracts ICO frames (PNG/BMP), and
+converts WebP/JPEG/GIF/AVIF — then Tauri generates the app icon set
+from the winning master.
 
-## Layout
+## Layout (`index.json`, format v2)
 
-- `index.json` — the catalogue: `entries[]` of
-  `{ slug, domains[], iconUrl, source }`. Every entry verifiably
-  serves a PNG ≥144px. Where a site has a usable official icon
-  resource, `iconUrl` is that official URL; nothing is self-hosted.
-- `sources/` — our own hosted PNG icons, generated only where no
-  usable official/provider PNG ≥144 exists (e.g. nhentai, whose site
-  maxes out at a 32px favicon; artwork there is the official logo
-  from Wikimedia). Blurry upscales from tiny (<144px) sources are
-  never kept.
+- `engine` — discovery config: `minPx`, accepted `formats`,
+  `genericPaths`, provider names (gstatic, Google s2, DuckDuckGo,
+  Simple Icons, Wikipedia, Wikimedia Commons).
+- `definitions[]` — per-site discovery rules:
+  `{ slug, domains[], paths[], note? }`. `paths` are probed first on
+  the target origin; the engine always also probes generic paths and
+  homepage-linked icons.
+- `entries[]` — always empty: kept only for combined-index
+  compatibility. Discovery is the source of truth.
 
-This repo has no GitHub Pages site — `index.json` is consumed
-directly (raw URL / combined index).
+Builder resolution order: user `--icon` → this index's definitions
+engine → icon providers → legacy gitcloud store → bundled Taurifier
+branding icon.
+
+This repo has no GitHub Pages site — `index.json` is consumed directly
+(raw URL / combined index).
