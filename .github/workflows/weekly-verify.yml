@@ -1,0 +1,56 @@
+# Weekly icon-definitions verification: probes every definition live
+# (registrable-domain identity check, parked-domain rejection, TLS
+# enforced), stamps status into index.json, and opens/updates an
+# issue when a definition dies. Code in sibling repos is never
+# blocked by this job's outcome.
+name: Weekly icon verification
+run-name: "Icons verify · ${{ github.event_name }}"
+
+on:
+  schedule:
+    - cron: '0 6 * * 1' # Mondays 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  verify:
+    name: verify definitions
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+      - name: Verify definitions
+        id: verify
+        continue-on-error: true
+        run: node scripts/verify-definitions.mjs
+      - name: Commit refreshed index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.json verification-report.md
+          if git diff --cached --quiet; then
+            echo "No index changes."
+          else
+            git commit -m "chore: weekly icon definitions verification ($(date -u +%F))"
+            git push
+          fi
+      - name: Report dead definitions
+        if: steps.verify.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TITLE="Icon definitions failing verification"
+          BODY=$(cat verification-report.md)
+          NUM=$(gh issue list --state open --search "in:title $TITLE" --json number --jq '.[0].number' 2>/dev/null || true)
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body "$BODY"
+          else
+            gh issue create --title "$TITLE" --body "$BODY"
+          fi

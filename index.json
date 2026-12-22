@@ -41,7 +41,12 @@
       "paths": [
         "/assets/images/general/apple-touch-icon.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 512x512 at https://basecamp.com/assets/images/general/apple-touch-icon.png"
+      }
     },
     {
       "slug": "connectwise",
@@ -51,7 +56,12 @@
       "paths": [
         "/globalassets/media/icons/favicons/www/cw-schema-logo.png?ts=1104_041942"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 1200x630 at https://www.connectwise.com/globalassets/media/icons/favicons/www/cw-schema-logo.png?ts=1104_041942"
+      }
     },
     {
       "slug": "devdocs",
@@ -61,7 +71,12 @@
       "paths": [
         "/images/apple-icon-160.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 160x160 at https://devdocs.io/images/apple-icon-160.png"
+      }
     },
     {
       "slug": "diaro",
@@ -71,7 +86,12 @@
       "paths": [
         "/favicons/apple-touch-icon-152x152.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 152x152 at https://diaroapp.com/favicons/apple-touch-icon-152x152.png"
+      }
     },
     {
       "slug": "duckduckgo",
@@ -81,7 +101,12 @@
       "paths": [
         "/static-assets/favicons/DDG-iOS-icon_152x152.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 152x152 at https://duckduckgo.com/static-assets/favicons/DDG-iOS-icon_152x152.png"
+      }
     },
     {
       "slug": "facebook",
@@ -90,7 +115,12 @@
       ],
       "paths": [
         "/apple-touch-icon.png"
-      ]
+      ],
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "WebP at https://facebook.com/apple-touch-icon.png (engine converts)"
+      }
     },
     {
       "slug": "fastmail",
@@ -100,7 +130,12 @@
       "paths": [
         "/apple-touch-icon.png?v=961604de"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 180x180 at https://www.fastmail.com/apple-touch-icon.png?v=961604de"
+      }
     },
     {
       "slug": "feedly",
@@ -110,7 +145,12 @@
       "paths": [
         "/apple-touch-icon.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 144x144 at https://feedly.com/apple-touch-icon.png"
+      }
     },
     {
       "slug": "github",
@@ -121,7 +161,12 @@
         "/fluidicon.png",
         "/favicon.ico"
       ],
-      "note": "Official 512 PNG (verified)."
+      "note": "Official 512 PNG (verified).",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 512x512 at https://github.com/fluidicon.png"
+      }
     },
     {
       "slug": "gitlab",
@@ -131,7 +176,12 @@
       "paths": [
         "/images/ico/favicon-192x192.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 192x192 at https://about.gitlab.com/images/ico/favicon-192x192.png"
+      }
     },
     {
       "slug": "gitter",
@@ -141,7 +191,12 @@
       "paths": [
         "/assets/favicon/sale/apple-touch-icon.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 180x180 at https://gitter.net/assets/favicon/sale/apple-touch-icon.png"
+      }
     },
     {
       "slug": "google",
@@ -151,7 +206,12 @@
       "paths": [
         "/2026/assets/images/icons/favicon-android-chrome-512x512.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 512x512 at https://io.google/2026/assets/images/icons/favicon-android-chrome-512x512.png"
+      }
     },
     {
       "slug": "google-sheets",
@@ -162,7 +222,15 @@
         "/apple-touch-icon.png",
         "/favicon.ico"
       ],
-      "note": "Google-served icons are small (<144); engine falls through to providers."
+      "note": "Google-served icons are small (<144); engine falls through to providers.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": false,
+        "detail": "not an icon format"
+      },
+      "cdnDomains": [
+        "gstatic.com"
+      ]
     },
     {
       "slug": "hbo-max",
@@ -172,7 +240,12 @@
       ],
       "paths": [
         "/apple-touch-icon.png"
-      ]
+      ],
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 180x180 at https://www.hbomax.com/apple-touch-icon.png"
+      }
     },
     {
       "slug": "hipchat",
@@ -182,17 +255,28 @@
       "paths": [
         "/brand/logo.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 256x256 at https://hipchat.app/brand/logo.png"
+      }
     },
     {
       "slug": "ifttt",
       "domains": [
-        "ifttt.com"
+        "ifttt.com",
+        "ifttt.ai"
       ],
       "paths": [
         "/builds/assets/apple-touch-icon-ifttt-ai-180-D1OvLiQk.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": false,
+        "detail": "off-domain redirect ifttt.ai (declared: ifttt.com)"
+      }
     },
     {
       "slug": "instagram",
@@ -201,7 +285,12 @@
       ],
       "paths": [
         "/apple-touch-icon.png"
-      ]
+      ],
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": false,
+        "detail": "not an icon format"
+      }
     },
     {
       "slug": "instapaper",
@@ -211,7 +300,12 @@
       "paths": [
         "/static/img/apple-icon-144x144.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 145x145 at https://instapaper.com/static/img/apple-icon-144x144.png"
+      }
     },
     {
       "slug": "jsfiddle",
@@ -221,7 +315,12 @@
       "paths": [
         "/wp-content/uploads/2025/10/cropped-5f278cfc5e5f020b0f82a478_ball-icon-192x192.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 192x192 at https://jsfiddle.io/wp-content/uploads/2025/10/cropped-5f278cfc5e5f020b0f82a478_ball-icon-192x192.png"
+      }
     },
     {
       "slug": "lewdzone",
@@ -231,7 +330,12 @@
       "paths": [
         "/branding/lewdzone/android-chrome-512x512.png"
       ],
-      "note": "Official 512 icon lives under branding/, not in homepage icon links (verified PNG 512x512)."
+      "note": "Official 512 icon lives under branding/, not in homepage icon links (verified PNG 512x512).",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 512x512 at https://lewdzone.com/branding/lewdzone/android-chrome-512x512.png"
+      }
     },
     {
       "slug": "netflix",
@@ -242,7 +346,12 @@
         "/apple-touch-icon.png",
         "/favicon.ico"
       ],
-      "note": "Largest official rasters found are small; engine rejects <144 and falls through to providers/Wikipedia."
+      "note": "Largest official rasters found are small; engine rejects <144 and falls through to providers/Wikipedia.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": false,
+        "detail": "not an icon format"
+      }
     },
     {
       "slug": "nhentai",
@@ -254,7 +363,12 @@
         "/favicon.ico",
         "/favicon.svg"
       ],
-      "note": "Site only ships a 32px favicon; engine rejects <144 and the self-hosted sources/ icon (catalogue entry) applies."
+      "note": "Site only ships a 32px favicon; engine rejects <144 and the self-hosted sources/ icon (catalogue entry) applies.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": false,
+        "detail": "not an icon format"
+      }
     },
     {
       "slug": "nirvanahq",
@@ -264,7 +378,12 @@
       "paths": [
         "/apple-touch-icon.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 180x180 at https://www.nirvanahq.com/apple-touch-icon.png"
+      }
     },
     {
       "slug": "outlook",
@@ -274,7 +393,12 @@
       ],
       "paths": [
         "/apple-touch-icon.png"
-      ]
+      ],
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": false,
+        "detail": "not an icon format"
+      }
     },
     {
       "slug": "pandora",
@@ -284,7 +408,12 @@
       "paths": [
         "/img/pandora_favicon_144.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 144x144 at https://www.pandora.com/img/pandora_favicon_144.png"
+      }
     },
     {
       "slug": "pocket",
@@ -294,7 +423,12 @@
       "paths": [
         "/apple-icon.png?apple-icon.2g_7p44wffq15.png?dpl=e9ca994e5563"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 180x180 at https://pocket.com/apple-icon.png?apple-icon.2g_7p44wffq15.png?dpl=e9ca994e5563"
+      }
     },
     {
       "slug": "pocketcasts",
@@ -304,7 +438,12 @@
       "paths": [
         "/favicons/favicon-512x512.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 512x512 at https://pocketcasts.com/favicons/favicon-512x512.png"
+      }
     },
     {
       "slug": "quire",
@@ -314,7 +453,12 @@
       "paths": [
         "/Quire_fluid.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 514x514 at https://quire.io/Quire_fluid.png"
+      }
     },
     {
       "slug": "reddit",
@@ -323,7 +467,12 @@
       ],
       "paths": [
         "/apple-touch-icon.png"
-      ]
+      ],
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": false,
+        "detail": "PNG 57x57 < 144"
+      }
     },
     {
       "slug": "rule34video",
@@ -334,7 +483,12 @@
         "/favicon.ico",
         "/apple-touch-icon.png"
       ],
-      "note": "Site down with SSL issues (ERR_CERT_AUTHORITY_INVALID, HSTS) as of 2026-12-22; generic providers only until it returns."
+      "note": "Site down with SSL issues (ERR_CERT_AUTHORITY_INVALID, HSTS) as of 2026-12-22; generic providers only until it returns.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": false,
+        "detail": "fetch failed (node + curl)"
+      }
     },
     {
       "slug": "slides",
@@ -344,7 +498,12 @@
       "paths": [
         "/apple-touch-icon.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 180x180 at https://slides.com/apple-touch-icon.png"
+      }
     },
     {
       "slug": "tallyfy",
@@ -354,7 +513,12 @@
       "paths": [
         "/brand/v1/tallyfy-touch-180-v1.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 180x180 at https://tallyfy.com/brand/v1/tallyfy-touch-180-v1.png"
+      }
     },
     {
       "slug": "teamgantt",
@@ -364,7 +528,12 @@
       "paths": [
         "/apple-touch-icon.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 180x180 at https://www.teamgantt.com/apple-touch-icon.png"
+      }
     },
     {
       "slug": "twitch",
@@ -374,7 +543,12 @@
       "paths": [
         "/apple-touch-icon.png"
       ],
-      "note": "Verified PNG 180x180."
+      "note": "Verified PNG 180x180.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 180x180 at https://www.twitch.tv/apple-touch-icon.png"
+      }
     },
     {
       "slug": "udemy",
@@ -384,7 +558,12 @@
       "paths": [
         "/apple-touch-icon.png",
         "/favicon.ico"
-      ]
+      ],
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": false,
+        "detail": "not an icon format"
+      }
     },
     {
       "slug": "untappd",
@@ -394,7 +573,12 @@
       "paths": [
         "/assets/apple-touch-icon.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 144x144 at https://untappd.com/assets/apple-touch-icon.png"
+      }
     },
     {
       "slug": "waffle",
@@ -404,7 +588,12 @@
       "paths": [
         "/apple-touch-icon.5835c1c5.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 180x180 at https://waffle.dev/apple-touch-icon.5835c1c5.png"
+      }
     },
     {
       "slug": "whatsapp",
@@ -414,7 +603,12 @@
       "paths": [
         "/favicon.ico"
       ],
-      "note": "Site favicon is small; Wikipedia provider supplies the official logo artwork."
+      "note": "Site favicon is small; Wikipedia provider supplies the official logo artwork.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": false,
+        "detail": "not an icon format"
+      }
     },
     {
       "slug": "workflowy",
@@ -424,7 +618,12 @@
       "paths": [
         "/apple-touch-icon.png"
       ],
-      "note": "Auto-derived from official catalogue entry; engine probes live."
+      "note": "Auto-derived from official catalogue entry; engine probes live.",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 180x180 at https://workflowy.com/media/webflow/apple-touch-icon.png"
+      }
     },
     {
       "slug": "x",
@@ -433,7 +632,12 @@
       ],
       "paths": [
         "/apple-touch-icon.png"
-      ]
+      ],
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 1024x1024 at https://x.com/apple-touch-icon.png"
+      }
     },
     {
       "slug": "youtube",
@@ -444,7 +648,12 @@
       "paths": [
         "/s/desktop/17af9725/img/favicon_144x144.png"
       ],
-      "note": "Official 144 favicon (hash rotates; homepage-linked candidates also probed)."
+      "note": "Official 144 favicon (hash rotates; homepage-linked candidates also probed).",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 144x144 at https://www.youtube.com/s/desktop/17af9725/img/favicon_144x144.png"
+      }
     },
     {
       "slug": "youtube-music",
@@ -454,7 +663,12 @@
       "paths": [
         "/img/favicon_144.png"
       ],
-      "note": "Official YouTube Music host is music.youtube.com (verified PNG 144x144)."
+      "note": "Official YouTube Music host is music.youtube.com (verified PNG 144x144).",
+      "status": {
+        "lastVerified": "2026-12-22",
+        "ok": true,
+        "detail": "PNG 144x144 at https://music.youtube.com/img/favicon_144.png"
+      }
     }
   ],
   "entries": [],
