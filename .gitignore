@@ -1,0 +1,35 @@
+# ════════════════════════════════════════════════════════════════════════════
+#  Git ignore rules
+#
+#  Grouped by purpose (HELIX Origin grouped format).
+# ════════════════════════════════════════════════════════════════════════════
+
+# ── Logs ───────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Secrets & credentials ──────────────────────────────────────────────────
+# Secrets, environment files & signing material.
+.env
+.env.*
+!.env.example
+*.pfx
+*.key
+
+# ── Editors & tooling ──────────────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+
+# ── Agent artifacts ────────────────────────────────────────────────────────
+# Local scratch & continuity artifacts — never commit (HELIX standard).
+/.opencode/
+AGENTS.md
+HANDOFF.md
+CLAUDE.md
+/.cursor/
+/.continue/
+/research/
+
+# ── OS artifacts ───────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
