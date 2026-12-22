@@ -1,11 +1,12 @@
 {
   "kind": "icons",
   "generated": "2026-12-22",
-  "count": 57,
+  "count": 55,
   "entries": [
     {
       "slug": "aws-cloud9",
       "domains": [
+        "cloud9.aws.com",
         "aws.amazon.com"
       ],
       "iconUrl": "https://a0.awsstatic.com/libra-css/images/site/touch-icon-ipad-144-smile.png",
@@ -124,14 +125,6 @@
       "source": "self-hosted in sources/ (official favicon artwork 256x256 upscaled to 512; no >=144 official/provider PNG found)"
     },
     {
-      "slug": "google-messages",
-      "domains": [
-        "googlemessages.com"
-      ],
-      "iconUrl": "https://forsale.spaceship-cdn.com/static/latest/3.latest/assets/fonts/favicon-512x512.png",
-      "source": "official site resource (verified PNG 512x512)"
-    },
-    {
       "slug": "google-photos",
       "domains": [
         "photos.google.com"
@@ -150,7 +143,7 @@
     {
       "slug": "ifttt",
       "domains": [
-        "ifttt.ai"
+        "ifttt.com"
       ],
       "iconUrl": "https://web-assets.ifttt.com/builds/assets/apple-touch-icon-ifttt-ai-180-D1OvLiQk.png",
       "source": "official site resource (verified PNG 180x180)"
@@ -210,14 +203,6 @@
       ],
       "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://messenger.com/&size=256",
       "source": "generic favicon service PNG 192x192 for messenger.com"
-    },
-    {
-      "slug": "microsoft-todo",
-      "domains": [
-        "microsofttodo.com"
-      ],
-      "iconUrl": "https://forsale.spaceship-cdn.com/static/latest/3.latest/assets/fonts/favicon-512x512.png",
-      "source": "official site resource (verified PNG 512x512)"
     },
     {
       "slug": "nhentai",
@@ -326,6 +311,7 @@
     {
       "slug": "slack",
       "domains": [
+        "slack.com",
         "slack.dev"
       ],
       "iconUrl": "https://d34u8crftukxnk.cloudfront.net/slack.dev/local/cropped-slack-favicon.png?w=192",
@@ -455,10 +441,10 @@
     {
       "slug": "youtube-music",
       "domains": [
-        "youtubemusic.io"
+        "music.youtube.com"
       ],
-      "iconUrl": "https://youtubemusic.io/icons/icon-192x192.png",
-      "source": "official site resource (verified PNG 192x192)"
+      "iconUrl": "https://music.youtube.com/img/favicon_144.png",
+      "source": "official site resource (verified PNG 144x144)"
     }
   ]
 }
