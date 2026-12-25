@@ -4,6 +4,12 @@ All notable changes to this project are documented here.
 
 ## Unreleased
 
+## [0.1.1] - 2026-12-25
+
+### Changed
+
+- **Dependencies:** chore(deps): bump the actions group across 1 directory with 2 updates (#3) (automated Dependabot patch release)
+
 ## [0.1.0] - 2026-12-22
 
 ### Added
