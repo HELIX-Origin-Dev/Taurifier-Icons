@@ -1,6 +1,6 @@
 {
   "$schema": "https://health.helix-origin.club/hub.schema.json",
-  "exclude": false,
+  "exclude": true,
   "display_name": "Taurifier Icons",
   "abbreviation": "TI",
   "category": "Developer Tools",
