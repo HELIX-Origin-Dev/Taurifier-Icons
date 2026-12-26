@@ -11,6 +11,6 @@
 
 If you discover a security flaw, please report it responsibly:
 
-- Open a **Private Security Advisory** on [GitHub Security Advisories](https://github.com/HELIX-Origin-Dev/taurifier-icons/security/advisories/new).
+- Open a **Private Security Advisory** on [GitHub Security Advisories](https://github.com/HELIX-Origin-Dev/Taurifier-Icons/security/advisories/new).
 - Do not publicly disclose vulnerabilities before a fix is published.
 - Include your OS, shell version, reproduction steps, and expected vs. actual behavior.

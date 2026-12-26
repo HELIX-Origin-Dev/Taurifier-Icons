@@ -8,13 +8,13 @@
 # Taurifier Icons
 
 <p>
-  <a href="https://github.com/HELIX-Origin-Dev/taurifier-icons/actions/workflows/weekly-verify.yml"><img src="https://img.shields.io/github/actions/workflow/status/HELIX-Origin-Dev/taurifier-icons/weekly-verify.yml?branch=main&amp;label=Weekly%20verification&amp;style=plastic&amp;labelColor=090b12" alt="Weekly verification" height="22" /></a>
+  <a href="https://github.com/HELIX-Origin-Dev/Taurifier-Icons/actions/workflows/weekly-verify.yml"><img src="https://img.shields.io/github/actions/workflow/status/HELIX-Origin-Dev/Taurifier-Icons/weekly-verify.yml?branch=main&amp;label=Weekly%20verification&amp;style=plastic&amp;labelColor=090b12" alt="Weekly verification" height="22" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-38bdf8?style=plastic&amp;labelColor=090b12" alt="License: MIT" height="22" /></a>
 </p>
 
 **Icon discovery definitions for Taurifier.** Instead of hardcoded icon URLs, this repo carries per-site probe rules the builder's icon engine executes live at wrap-build time: definition paths first, then generic paths and homepage-linked icons, accepting the largest verified PNG ≥144px, rasterizing SVG, extracting ICO frames (PNG/BMP), and converting WebP/JPEG/GIF/AVIF. No self-hosted icon files — discovery is the source of truth, and Tauri generates the final icon set from the winning master.
 
-- **Taurifier:** [github.com/HELIX-Origin-Dev/taurifier](https://github.com/HELIX-Origin-Dev/taurifier)
+- **Taurifier:** [github.com/HELIX-Origin-Dev/Taurifier](https://github.com/HELIX-Origin-Dev/Taurifier)
 - **HELIX Origin Portal:** [www.helix-origin.club](https://www.helix-origin.club/)
 
 ## How it works

@@ -133,7 +133,7 @@ function judge(buf, finalUrlStr, declaredDomains, minPx, cdnDomains, via) {
   // trusted by construction — they are ours, served from this repo.
   const isSelfHosted =
     finalUrl.hostname === 'raw.githubusercontent.com' &&
-    finalUrl.pathname.includes('/HELIX-Origin-Dev/taurifier-icons/');
+    finalUrl.pathname.includes('/HELIX-Origin-Dev/Taurifier-Icons/');
   if (!isSelfHosted && !declaredDomainsReg.includes(finalDomain)) {
     return {
       ok: false,

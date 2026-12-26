@@ -359,7 +359,7 @@
         "nhentai.net"
       ],
       "paths": [
-        "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/nhentai.png",
+        "https://raw.githubusercontent.com/HELIX-Origin-Dev/Taurifier-Icons/main/sources/nhentai.png",
         "/favicon.png",
         "/favicon.ico",
         "/favicon.svg"
@@ -481,7 +481,7 @@
         "rule34video.com"
       ],
       "paths": [
-        "https://raw.githubusercontent.com/HELIX-Origin-Dev/taurifier-icons/main/sources/rule34video.png",
+        "https://raw.githubusercontent.com/HELIX-Origin-Dev/Taurifier-Icons/main/sources/rule34video.png",
         "/favicon.ico",
         "/apple-touch-icon.png"
       ],
